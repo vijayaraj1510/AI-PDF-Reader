@@ -1,0 +1,6 @@
+flask
+openai
+python-dotenv
+PyPDF2
+faiss-cpu
+numpy
